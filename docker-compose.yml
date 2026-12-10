@@ -1,7 +1,7 @@
 services:
   # Disposable container: downloads an archive of templates and places a random one in ./site
   site-init:
-    image: alpine:3.24
+    image: alpine:3.25
     environment:
       - TEMPLATES_URL=${TEMPLATES_URL:-https://github.com/learning-zone/website-templates/archive/refs/heads/master.zip}
       - FORCE=${FORCE:-0}
